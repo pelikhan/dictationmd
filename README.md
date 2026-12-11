@@ -24,8 +24,8 @@ Example:
 ```markdown
 ---
 description: Corrects speech-to-text for the dictationmd project vocabulary.
-model: gpt-4o-mini
 ---
+dictation
 ```
 
 ## 🤔 Why
