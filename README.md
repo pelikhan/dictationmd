@@ -2,6 +2,16 @@
 
 > A standard for defining a speech-to-text correction prompt — so your repo's jargon survives the mic.
 
+## Install the skill
+
+This repository ships one Agent Skill, [`dictationmd`](skills/dictationmd/SKILL.md). It helps you create or update a `DICTATION.md` for any repository and apply that repository's vocabulary to dictated text.
+
+```sh
+gh skill install pelikhan/dictationmd dictationmd
+```
+
+In your target repository, ask your agent to create a `DICTATION.md` from the project's terminology or to correct a supplied transcript using an existing `DICTATION.md`. The skill does not enable microphone capture or configure your editor.
+
 ## 📄 The Spec
 
 `DICTATION.md` is an optional, repository-level prompt file that corrects transcription text to match repository-specific jargon.
